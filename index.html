@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Textile Wholesale | Toptan Satış Mağazası</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+        :root {
+            --brand-gold: #c5a358;
+            --brand-dark: #121212;
+        }
+
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fff; }
+        .heading-font { font-family: 'Marcellus', serif; }
+        
+        .hero-section {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .gold-border { border-color: var(--brand-gold); }
+        .gold-text { color: var(--brand-gold); }
+        .gold-bg { background-color: var(--brand-gold); }
+
+        .nav-blur {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        .product-card-hover {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Sabit WP Butonu */
+        .wp-float-premium {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            z-index: 1000;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50% 50% 50% 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .wp-float-premium:hover { transform: scale(1.1) rotate(5deg); }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <a href="https://wa.me/905550000000" class="wp-float-premium">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <nav class="fixed w-full z-[100] nav-blur border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="heading-font text-2xl font-bold tracking-widest border-x-2 border-black px-4">
+                ELITE<span class="gold-text">WHOLESALE</span>
+            </div>
+            <div class="hidden lg:flex space-x-12 text-[11px] font-bold uppercase tracking-[0.2em] text-gray-600">
+                <a href="#" class="hover:text-black transition">Ana Sayfa</a>
+                <a href="#kategoriler" class="hover:text-black transition">Koleksiyonlar</a>
+                <a href="#toptan-sartlar" class="hover:text-black transition">Toptan Şartlar</a>
+                <a href="#iletisim" class="hover:text-black transition">İletişim</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-[10px] font-extrabold bg-black text-white px-3 py-1 rounded">MİN. 10 ADET</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section flex items-center justify-center text-center">
+        <div class="max-w-5xl px-6" data-aos="fade-up" data-aos-duration="1200">
+            <h2 class="text-white text-sm font-semibold tracking-[0.4em] uppercase mb-6 opacity-80">Premium Tekstil Mağazası</h2>
+            <h1 class="heading-font text-5xl md:text-8xl text-white leading-tight mb-8">KALİTEYİ <br> <span class="italic gold-text">TOPTAN</span> TEDARİK EDİN</h1>
+            <p class="text-white/70 text-lg mb-10 font-light max-w-2xl mx-auto leading-relaxed">
+                Butik mağazalar ve ihracatçılar için özel küratörlük. Mağazamızda sadece serili ve minimum 10 adet satış yapılmaktadır.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="#kategoriler" class="gold-bg text-white px-12 py-5 font-bold uppercase tracking-widest hover:brightness-110 transition shadow-xl">Koleksiyonu Keşfet</a>
+                <a href="https://wa.me/905550000000" class="text-white border-b-2 border-white py-2 font-bold uppercase tracking-widest hover:text-gold transition">Fiyat Teklifi İste</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="toptan-sartlar" class="bg-gray-50 py-16 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+            <div data-aos="fade-up">
+                <div class="heading-font text-3xl font-bold mb-2">10+</div>
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Minimum Alım</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="100">
+                <div class="heading-font text-3xl font-bold mb-2">24h</div>
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Stoktan Gönderim</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <div class="heading-font text-3xl font-bold mb-2">WORLD</div>
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Global Lojistik</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="300">
+                <div class="heading-font text-3xl font-bold mb-2">%100</div>
+                <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">İhracat Kalitesi</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kategoriler" class="py-32 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-24" data-aos="fade-up">
+            <h3 class="gold-text font-bold text-xs tracking-[0.5em] uppercase mb-4 italic">Kategoriler</h3>
+            <h2 class="heading-font text-4xl md:text-5xl uppercase font-bold tracking-tight">Mağaza Gruplarımız</h2>
+            <div class="h-[2px] w-24 gold-bg mx-auto mt-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div onclick="showProducts('Erkek')" class="product-card-hover group cursor-pointer" data-aos="fade-up">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                    <div class="absolute bottom-8 left-8 text-white">
+                        <h4 class="heading-font text-3xl font-bold uppercase tracking-tighter">Erkek Giyim</h4>
+                        <p class="text-[10px] font-bold tracking-widest opacity-0 group-hover:opacity-100 transition-all mt-2 uppercase">Kataloğu Görüntüle —</p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="showProducts('Kadın')" class="product-card-hover group cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                    <div class="absolute bottom-8 left-8 text-white">
+                        <h4 class="heading-font text-3xl font-bold uppercase tracking-tighter">Kadın Giyim</h4>
+                        <p class="text-[10px] font-bold tracking-widest opacity-0 group-hover:opacity-100 transition-all mt-2 uppercase">Kataloğu Görüntüle —</p>
+                    </div>
+                </div>
+            </div>
+
+            <div onclick="showProducts('Aksesuar')" class="product-card-hover group cursor-pointer" data-aos="fade-up" data-aos-delay="400">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&q=80" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                    <div class="absolute bottom-8 left-8 text-white">
+                        <h4 class="heading-font text-3xl font-bold uppercase tracking-tighter">Aksesuar</h4>
+                        <p class="text-[10px] font-bold tracking-widest opacity-0 group-hover:opacity-100 transition-all mt-2 uppercase">Kataloğu Görüntüle —</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="urun-bolumu" class="max-w-7xl mx-auto px-8 py-10"></section>
+
+    <footer id="iletisim" class="bg-zinc-950 text-white pt-24 pb-12 px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-20 border-b border-white/10 pb-20">
+            <div>
+                <h4 class="heading-font text-3xl font-bold mb-8 tracking-widest">ELITE<span class="gold-text">TX</span></h4>
+                <p class="text-gray-400 font-light leading-loose text-sm">
+                    Toptan giyimde butik kalite ve mağaza disiplini. Tüm dünyadaki iş ortaklarımıza en trend koleksiyonları hızlı stok ile ulaştırıyoruz.
+                </p>
+            </div>
+            <div>
+                <h5 class="text-[10px] font-bold uppercase tracking-[0.3em] mb-8 gold-text">MAĞAZA MERKEZİ</h5>
+                <ul class="space-y-4 text-sm text-gray-300">
+                    <li class="flex items-start italic"><i class="fa-solid fa-map-pin mr-4 mt-1 gold-text"></i> Merter Tekstil Ticaret Merkezi, No:12 Güngören / İSTANBUL</li>
+                    <li><i class="fa-solid fa-phone mr-4 gold-text"></i> +90 212 000 00 00</li>
+                    <li class="font-bold"><i class="fa-brands fa-whatsapp mr-4 gold-text"></i> +90 555 000 00 00</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-[10px] font-bold uppercase tracking-[0.3em] mb-8 gold-text">BÜLTEN & KATALOG</h5>
+                <p class="text-xs text-gray-500 mb-6">Yeni gelen serilerden haberdar olmak için WhatsApp hattımıza 'ABONE' yazın.</p>
+                <a href="https://wa.me/905550000000" class="block text-center border border-white/20 py-4 text-[10px] font-bold tracking-widest hover:bg-white hover:text-black transition uppercase">
+                    WP Katalog Listesine Katıl
+                </a>
+            </div>
+        </div>
+        <div class="text-center pt-12 flex flex-col md:flex-row justify-between items-center text-[10px] font-bold text-gray-500 tracking-widest uppercase">
+            <span>&copy; 2026 Elite Textile Wholesale.</span>
+            <span class="mt-4 md:mt-0">SADECE TOPTAN SATIŞ - MİNİMUM 10 ADET</span>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        const urunData = {
+            'Erkek': [
+                {ad: 'Premium Keten Gömlek', seri: 'Min. 10 Adet (2 S / 3 M / 3 L / 2 XL)', img: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400'},
+                {ad: 'Slim Fit Chino Pantolon', seri: 'Min. 10 Adet (Serili Paket)', img: 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400'}
+            ],
+            'Kadın': [
+                {ad: 'İpek Karışımlı Bluz', seri: 'Min. 10 Adet (Tam Seri)', img: 'https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=400'},
+                {ad: 'Oversize Kaşe Kaban', seri: 'Min. 10 Adet (S-M-L)', img: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400'}
+            ],
+            'Aksesuar': [
+                {ad: 'Toptan Deri Kemer Seti', seri: 'Min. 20 Adet Karışık', img: 'https://images.unsplash.com/photo-1624222247344-550fb80583dc?w=400'},
+                {ad: 'Premium Çanta Koleksiyonu', seri: 'Min. 10 Adet', img: 'https://images.unsplash.com/photo-1584917033904-493bb3c3d1b8?w=400'}
+            ]
+        };
+
+        function showProducts(cat) {
+            const container = document.getElementById('urun-bolumu');
+            let html = `
+                <div class="bg-white border border-gray-100 p-12 shadow-2xl" data-aos="zoom-in">
+                    <div class="flex justify-between items-center mb-12 border-b pb-6">
+                        <h3 class="heading-font text-3xl uppercase font-bold">${cat} Toptan Seri Listesi</h3>
+                        <span class="text-xs gold-text font-bold tracking-widest uppercase italic">Güncel Stok Bilgisi</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            `;
+            
+            urunData[cat].forEach(u => {
+                html += `
+                    <div class="flex bg-gray-50 group hover:bg-white border border-transparent hover:border-gold transition-all duration-300">
+                        <img src="${u.img}" class="w-32 h-40 object-cover">
+                        <div class="p-6 flex flex-col justify-center">
+                            <h4 class="font-extrabold text-sm uppercase mb-1">${u.ad}</h4>
+                            <p class="text-[10px] text-gray-400 font-bold mb-4 italic">${u.seri}</p>
+                            <a href="https://wa.me/905550000000?text=${cat} - ${u.ad} ürünü için 10 adet ve üzeri toptan fiyat teklifi istiyorum." 
+                               class="text-[9px] font-black tracking-widest bg-black text-white px-4 py-2 hover:bg-gold transition text-center uppercase">
+                               Fiyat Teklifi Al
+                            </a>
+                        </div>
+                    </div>
+                `;
+            });
+
+            html += `</div></div>`;
+            container.innerHTML = html;
+            container.scrollIntoView({ behavior: 'smooth' });
+            AOS.refresh();
+        }
+    </script>
+</body>
+</html>
